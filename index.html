@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoRacha - Catálogo y Ofertas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"> MotoRacha</div>
+        <nav>
+            <a href="#motos">Motos</a>
+            <a href="#cascos">Cascos</a>
+            <a href="#ofertas">Ofertas 🔥</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Encuentra la moto de tus sueños y el mejor equipamiento</h2>
+        <p>Modelos exclusivos, precios imbatibles y ofertas semanales.</p>
+    </section>
+
+    <section id="ofertas" class="seccion-ofertas">
+        <h2>🔥 ¡Ofertas Flash de la Semana! 🔥</h2>
+        <div class="grid-productos">
+            <div class="producto oferta-card">
+                <span class="etiqueta-descuento">-15%</span>
+                <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=400" alt="Moto Deportiva">
+                <h3>Moto Deportiva Nitro 300</h3>
+                <p class="precio-antes">Antes: $4,500</p>
+                <p class="precio">$3,825</p>
+                <button onclick="agregarAlCarrito('Moto Deportiva Nitro 300', 3825)">Aprovechar Oferta</button>
+            </div>
+            <div class="producto oferta-card">
+                <span class="etiqueta-descuento">-30%</span>
+                <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=400" alt="Casco Premium">
+                <h3>Casco Integral Carbono</h3>
+                <p class="precio-antes">Antes: $300</p>
+                <p class="precio">$210</p>
+                <button onclick="agregarAlCarrito('Casco Integral Carbono', 210)">Aprovechar Oferta</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="motos" class="contenedor">
+        <h2>Catálogo de Motocicletas</h2>
+        <div class="grid-productos">
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=400" alt="Moto Custom">
+                <h3>Cruiser Custom 500cc</h3>
+                <p class="categoria">Estilo: Custom / Chopper</p>
+                <p class="precio">$5,900</p>
+                <button onclick="agregarAlCarrito('Cruiser Custom 500cc', 5900)">Agregar al Carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=400" alt="Moto Scooter">
+                <h3>Scooter Urbana 125cc</h3>
+                <p class="categoria">Estilo: Urbano</p>
+                <p class="precio">$1,950</p>
+                <button onclick="agregarAlCarrito('Scooter Urbana 125cc', 1950)">Agregar al Carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://2.bp.blogspot.com/-pA_M45RjSeg/WKhQXZq0DJI/AAAAAAAAB3A/e9Xvqo4TLo8SfdWL2_4ojZLa_w9BIOVmQCLcB/s1600/Motor%2Bcross%2BKX250F%2B2017.jpg" alt="Moto Enduro">
+                <h3>Enduro Cross 250cc</h3>
+                <p class="categoria">Estilo: Off-Road</p>
+                <p class="precio">$3,400</p>
+                <button onclick="agregarAlCarrito('Enduro Cross 250cc', 3400)">Agregar al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="cascos" class="contenedor">
+        <h2>Cascos y Accesorios</h2>
+        <div class="grid-productos">
+            <div class="producto">
+                <img src="https://data.outletmoto.eu/imgprodotto/casco-moto-cross-enduro-airoh-terminator-open-vision-carnage-nero-giallo_71560_zoom.jpg" alt="Casco Modular">
+                <h3>Casco Modular Verde</h3>
+                <p class="precio">$145</p>
+                <button onclick="agregarAlCarrito('Casco Modular Mate', 145)">Agregar al Carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=400" alt="Casco Offroad">
+                <h3>Casco Cross Pro Wild</h3>
+                <p class="precio">$180</p>
+                <button onclick="agregarAlCarrito('Casco Cross Pro Wild', 180)">Agregar al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MotoShop - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
